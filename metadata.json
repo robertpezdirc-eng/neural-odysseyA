@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Copy of Gemini Creative Assistant",
+  "description": "An application to generate creative content like stories and images using the power of Google's Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
